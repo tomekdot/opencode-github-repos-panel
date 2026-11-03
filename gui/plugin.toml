@@ -1,0 +1,10 @@
+id = "github-repos-panel"
+name = "GitHub Repos Panel"
+version = "0.2.0"
+contract = "1.15"
+description = "GitHub repositories sidebar panel with last push, language, stars, forks and topics"
+entry = "init.js"
+capabilities = ["server-write"]
+authors = ["tomekdot"]
+homepage = "https://github.com/tomekdot/opencode-github-repos-panel"
+license = "MIT"

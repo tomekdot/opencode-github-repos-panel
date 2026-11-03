@@ -1,0 +1,24 @@
+{
+  "name": "opencode-github-repos-panel",
+  "version": "0.2.0",
+  "description": "GitHub repositories sidebar panel for OpenCode Desktop",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": "./server.js",
+    "./gui-experimental": "./gui/plugin.toml"
+  },
+  "files": [
+    "server.js",
+    "rpc.js",
+    "gui/"
+  ],
+  "scripts": {
+    "check": "node scripts/check-rpc.mjs"
+  },
+  "devDependencies": {
+    "@opencode/client": "2.2.5",
+    "@opencode/plugin": "2.2.5"
+  }
+}
